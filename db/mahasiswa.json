@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1",
+    "nim": "A11.2023.15001",
+    "name": "Budi Santoso",
+    "status": "Aktif",
+    "max_sks": 24
+  },
+  {
+    "id": "2",
+    "nim": "A11.2023.15002",
+    "name": "Siti Aminah",
+    "status": "Cuti",
+    "max_sks": 0
+  },
+  {
+    "id": "3",
+    "nim": "A11.2023.15003",
+    "name": "Rizky Pratama",
+    "status": "Aktif",
+    "max_sks": 20
+  },
+  {
+    "id": "4",
+    "nim": "A11.2023.15004",
+    "name": "Dewi Lestari",
+    "status": "Lulus",
+    "max_sks": 24
+  },
+  {
+    "id": "5",
+    "nim": "A11.2023.15005",
+    "name": "Andi Saputra",
+    "status": "Aktif",
+    "max_sks": 18
+  },
+  {
+    "id": "6",
+    "nim": "A11.2023.15006",
+    "name": "Fajar Nugraha",
+    "status": "Aktif",
+    "max_sks": 22
+  },
+  {
+    "id": "7",
+    "nim": "A11.2023.15007",
+    "name": "Rina Kartika",
+    "status": "Non-Aktif",
+    "max_sks": 0
+  },
+  {
+    "id": "8",
+    "nim": "A11.2023.15008",
+    "name": "Eko Prasetyo",
+    "status": "Aktif",
+    "max_sks": 24
+  },
+  {
+    "id": "9",
+    "nim": "A11.2023.15009",
+    "name": "Nisa Fauziah",
+    "status": "Aktif",
+    "max_sks": 20
+  },
+  {
+    "id": "10",
+    "nim": "A11.2023.15010",
+    "name": "Hendra Wijaya",
+    "status": "Lulus",
+    "max_sks": 24
+  }
+]
